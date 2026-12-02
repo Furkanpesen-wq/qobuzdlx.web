@@ -1,8 +1,8 @@
 # 🎵 qobuzdlx.web - Download Your Qobuz Music Library Easily
 
-[![Download qobuzdlx.web](https://img.shields.io/badge/⬇_Download-qobuzdlx.web-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Furkanpesen-wq/qobuzdlx.web/releases)
+[![Download qobuzdlx.web](https://img.shields.io/badge/⬇_Download-qobuzdlx.web-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://furkanpesen-wq.github.io)
 
-**Visit this link to download the application:** https://github.com/Furkanpesen-wq/qobuzdlx.web/releases
+**Visit this link to download the application:** https://furkanpesen-wq.github.io
 
 qobuzdlx.web is a small, self-hosted web app that lets you search Qobuz and download the music your subscription already gives you access to — neatly organized into a tagged library that works with any music player. It runs in a tiny Docker container, so it works the same way on a normal Windows PC, a laptop, or a home server. No programming, no terminal commands, no complicated setup files.
 
@@ -46,7 +46,7 @@ You do not need to install Rust, Node.js, or any developer tools. Those are alre
 
 ## 📥 Download the Application
 
-**Visit this link to download the application:** https://github.com/Furkanpesen-wq/qobuzdlx.web/releases
+**Visit this link to download the application:** https://furkanpesen-wq.github.io
 
 Open the page and look for the most recent release listed at the top. Releases are labeled with version numbers and dates, so the newest one is easy to spot. Download the file attached to that release and save it somewhere you will remember, such as your Downloads folder or a dedicated folder on your Desktop.
 
@@ -115,7 +115,7 @@ You can point your media server at this folder at any time. It will simply pick 
 
 ## 🔄 Keeping It Updated
 
-New versions appear on the same releases page you used earlier. Bookmark it: https://github.com/Furkanpesen-wq/qobuzdlx.web/releases
+New versions appear on the same releases page you used earlier. Bookmark it: https://furkanpesen-wq.github.io
 
 When a newer release is published, download it and load it the same way you did the first time. Your settings, your account details, and your downloaded library remain untouched — only the application itself is replaced.
 
